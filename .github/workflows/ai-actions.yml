@@ -1,0 +1,14 @@
+name: AI Assistant Workflows
+
+on:
+  issues:
+    types: [opened]
+  pull_request:
+    types: [opened, edited]
+
+jobs:
+  ai-helper:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder for GitHub Models automation
+        run: echo "This workflow will later auto-assign, greet, detect duplicates, and guide PR rules."
